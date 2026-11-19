@@ -1,0 +1,31 @@
+﻿# Ambientes virtuais Python
+.venv/
+.venv-yolo/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporarios
+*.log
+*.tmp
+
+# Configuracoes locais
+.env
+.vscode/
+
+# Pesos de modelos de IA
+*.pt
+*.onnx
+
+# Videos originais e resultados temporarios
+Videos/
+outputs/
+runs/
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
