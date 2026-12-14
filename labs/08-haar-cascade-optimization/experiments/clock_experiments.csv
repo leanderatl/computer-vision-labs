@@ -1,0 +1,6 @@
+experiment,image,classifier,scale_factor,min_neighbors,min_width,min_height,preprocessing,ground_truth,tp,fp,fn,precision,recall,f1_score,status
+03.1,clock.jpg,clocks.xml,1.10,3,30,30,gray,9,4,0,5,1.000000,0.444444,0.615385,BASELINE
+03.2,clock.jpg,clocks.xml,1.05,3,30,30,gray,9,4,0,5,1.000000,0.444444,0.615385,NDRS_EXPERIMENTAL
+03.3,clock.jpg,clocks.xml,1.05,2,30,30,gray,9,5,0,4,1.000000,0.555556,0.714286,DRS
+03.4,clock.jpg,clocks.xml,1.05,2,30,30,equalize,9,5,0,4,1.000000,0.555556,0.714286,NDRS_EXPERIMENTAL
+03.5,clock.jpg,clocks.xml,1.05,2,30,30,clahe,9,6,0,3,1.000000,0.666667,0.800000,DRS

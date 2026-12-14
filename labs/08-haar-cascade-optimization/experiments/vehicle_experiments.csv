@@ -1,0 +1,5 @@
+experiment,image,classifier,scale_factor,min_neighbors,min_width,min_height,preprocessing,candidates,latency_ms,status
+02.2.1,car.jpg,cars.xml,1.10,3,30,30,gray,2,1915.38,BASELINE
+02.3,car.jpg,cars.xml,1.05,3,30,30,gray,6,601.22,DRS
+02.4,car.jpg,cars.xml,1.05,2,30,30,gray,9,531.81,DRS
+02.5,car.jpg,cars.xml,1.05,2,20,20,gray,9,558.55,NDRS_EXPERIMENTAL

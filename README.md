@@ -1,4 +1,16 @@
-﻿# Computer Vision Labs
+# Computer Vision Labs
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![YOLO11](https://img.shields.io/badge/YOLO11-Ultralytics-6236C7)
+![ByteTrack](https://img.shields.io/badge/Tracking-ByteTrack-555555)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Labs](https://img.shields.io/badge/Labs-08-success)
+![Status](https://img.shields.io/badge/Status-Experimental-orange)
 
 **Visão Computacional e Processamento de Imagens**
 
@@ -15,9 +27,11 @@ Documentar a evolução técnica dos algoritmos, desde os fundamentos de process
 
 - Python
 - OpenCV
+- NumPy
 - Ultralytics YOLO11
 - ByteTrack
 - PyTorch
+- PowerShell
 - Git e GitHub
 
 ## Laboratórios
@@ -31,8 +45,32 @@ Documentar a evolução técnica dos algoritmos, desde os fundamentos de process
 | 05 | Detecção de objetos com YOLO11n | Experimento realizado |
 | 06 | Rastreamento de objetos com ByteTrack | Experimento realizado |
 | 07 | Contagem de veículos por linha virtual | Experimento validado |
+| 08 | [Haar Cascade - Análise e otimização experimental](labs/08-haar-cascade-optimization/README.md) | Experimento reproduzido |
 
 Os códigos-fonte e os registros técnicos serão adicionados progressivamente.
+
+## Destaque experimental - LAB 08
+
+Análise e otimização dos parâmetros de inferência de
+classificadores em cascata previamente treinados.
+
+| Indicador | Resultado observado |
+|---|---:|
+| Detecções candidatas de veículos | 2 para 9 |
+| Recall de relógios - baseline | 44,44% |
+| Recall de relógios - CLAHE | 66,67% |
+| F1-Score de relógios - CLAHE | 80,00% |
+| Registros experimentais | 14 |
+
+O laboratório inclui código Python parametrizável,
+documentação técnica, métricas em CSV e reprodução
+funcional do experimento de detecção de relógios.
+
+As métricas são estimativas experimentais obtidas
+por avaliação visual em amostras reduzidas, sem
+validação independente ou cálculo formal de IoU.
+
+[Consultar documentação completa do LAB 08](labs/08-haar-cascade-optimization/README.md)
 
 ## Demonstração
 
@@ -49,7 +87,15 @@ Os experimentos seguem um protocolo de avaliação:
 - **DRS:** Deu Resultado Esperado.
 - **NDRS:** Não Deu Resultado Esperado.
 
-Os resultados inesperados são analisados e corrigidos antes do avanço para a próxima etapa.
+Os resultados inesperados são analisados antes do avanço para a próxima etapa.
+
+A metodologia também distingue:
+
+- **DRS parcial:** resultado parcialmente alcançado.
+- **NDRS técnico:** falha de execução ou implementação.
+- **NDRS experimental:** hipótese de melhoria não confirmada.
+
+Os resultados negativos são preservados como parte da documentação experimental.
 
 ## Estado do projeto
 

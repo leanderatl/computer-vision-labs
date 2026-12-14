@@ -1,0 +1,6 @@
+experiment,image,classifier,scale_factor,min_neighbors,min_width,min_height,preprocessing,candidates,status,observation
+04.1,people1.jpg,fullbody.xml,1.10,3,30,60,gray,0,NDRS_EXPERIMENTAL,Occlusion and unfavorable framing
+04.2,people2.jpg,fullbody.xml,1.10,3,30,60,gray,1,NDRS_EXPERIMENTAL,Incorrect partial detection
+04.3,people2.jpg,fullbody.xml,1.05,3,30,60,gray,,NDRS_EXPERIMENTAL,No significant improvement
+04.4,people3.jpg,fullbody.xml,1.05,3,30,60,gray,9,DRS_PARTIAL,Overlapping and partial bounding boxes
+04.5,people3.jpg,fullbody.xml,1.05,4,30,60,gray,9,NDRS_EXPERIMENTAL,No significant improvement
