@@ -1,0 +1,56 @@
+{
+    "imagem": "people3.jpg",
+    "resolucao": [
+        626,
+        294
+    ],
+    "resultados": [
+        {
+            "algoritmo": "HAAR",
+            "parametros": {
+                "scale_factor": 1.1,
+                "min_neighbors": 3,
+                "min_size": [
+                    30,
+                    30
+                ]
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "inicializacao_ms": 61.960000079125166,
+            "preprocessamento_ms": 11.208100011572242,
+            "latencia_ms": 33.586999983526766,
+            "fps_teorico": 29.773424256124827,
+            "evidencia": "01_HAAR_people3.png"
+        },
+        {
+            "algoritmo": "HOG",
+            "parametros": {
+                "upsample": 0,
+                "threshold": 0.0
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "inicializacao_ms": 639.191799913533,
+            "preprocessamento_ms": 0.29340002220124006,
+            "latencia_ms": 33.34700001869351,
+            "fps_teorico": 29.98770502412285,
+            "evidencia": "01_HOG_people3.png"
+        },
+        {
+            "algoritmo": "CNN",
+            "parametros": {
+                "upsample": 0
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "inicializacao_ms": 8.499299990944564,
+            "preprocessamento_ms": 0.29340002220124006,
+            "latencia_ms": 5824.081699945964,
+            "fps_teorico": 0.17170088805747316,
+            "evidencia": "01_CNN_people3.png"
+        }
+    ],
+    "painel": "01_COMPARATIVO_people3.png",
+    "validacao_visual": "PENDENTE"
+}

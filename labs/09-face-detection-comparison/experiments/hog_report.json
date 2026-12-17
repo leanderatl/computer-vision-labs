@@ -1,0 +1,116 @@
+{
+    "laboratorio": "HOG + SVM",
+    "data": "2026-12-17T17:18:28.414507",
+    "bibliotecas": {
+        "dlib": "20.0.1",
+        "opencv": "4.13.0",
+        "numpy": "2.2.6",
+        "cuda": false
+    },
+    "configuracao_selecionada": {
+        "upsample": 0,
+        "threshold": 0.0,
+        "selecao_provisoria": true
+    },
+    "experimentos": [
+        {
+            "etapa": "04.1",
+            "imagem": "megan.jpg",
+            "upsample": 0,
+            "threshold": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "inferencia_ms": 40.01,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "04.2",
+            "imagem": "megan.jpg",
+            "upsample": 1,
+            "threshold": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "inferencia_ms": 171.73,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "04.3",
+            "imagem": "gabriel.png",
+            "upsample": 0,
+            "threshold": 0.0,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "inferencia_ms": 31.88,
+            "status": "DRS"
+        },
+        {
+            "etapa": "05.1",
+            "imagem": "megan.jpg",
+            "upsample": 1,
+            "threshold": -0.5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "inferencia_ms": 206.19,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "05.2",
+            "imagem": "megan.jpg",
+            "upsample": 1,
+            "threshold": -1.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "inferencia_ms": 141.5,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "05.3",
+            "imagem": "megan.jpg",
+            "upsample": 1,
+            "threshold": -1.5,
+            "tp": 0,
+            "fp": 19,
+            "fn": 1,
+            "inferencia_ms": 152.69,
+            "status": "NDRS"
+        }
+    ],
+    "benchmark": {
+        "imagem": "gabriel.png",
+        "resolucao": [
+            400,
+            300
+        ],
+        "warmup": 10,
+        "repeticoes": 100,
+        "media_ms": 22.350303,
+        "mediana_ms": 21.4991,
+        "desvio_padrao_ms": 3.091712353185431,
+        "minimo_ms": 19.1016,
+        "maximo_ms": 35.1007,
+        "coeficiente_variacao_pct": 13.832977356886083,
+        "p50_ms": 21.4991,
+        "p90_ms": 26.103530000000006,
+        "p95_ms": 29.397535,
+        "p99_ms": 34.30434400000001,
+        "fps_teorico": 44.74212273542779,
+        "fps_loop_reportado": 44.27,
+        "consistencia_pct": 100.0,
+        "orcamento_30fps_pct": 98.0,
+        "csv_sha256": "69c3709cc26cbbbf2e73bfe504d3ddd1771d131cc180236bbe76271925c5f3ab"
+    },
+    "limitacoes": [
+        "Amostras reduzidas.",
+        "Validacao visual sem IoU formal.",
+        "Avaliacao restrita a face de interesse.",
+        "Benchmark com imagem repetida.",
+        "Ausencia de validacao independente.",
+        "FPS nao representa pipeline completo.",
+        "Experimentos historicos registrados manualmente."
+    ]
+}

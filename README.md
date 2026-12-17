@@ -9,7 +9,7 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Labs](https://img.shields.io/badge/Labs-08-success)
+![Labs](https://img.shields.io/badge/Labs-09-success)
 ![Status](https://img.shields.io/badge/Status-Experimental-orange)
 
 **Visão Computacional e Processamento de Imagens**
@@ -46,6 +46,7 @@ Documentar a evolução técnica dos algoritmos, desde os fundamentos de process
 | 06 | Rastreamento de objetos com ByteTrack | Experimento realizado |
 | 07 | Contagem de veículos por linha virtual | Experimento validado |
 | 08 | [Haar Cascade - Análise e otimização experimental](labs/08-haar-cascade-optimization/README.md) | Experimento reproduzido |
+| 09 | [Face Detection Comparison](labs/09-face-detection-comparison) | Haar Cascade, HOG, CNN |
 
 Os códigos-fonte e os registros técnicos serão adicionados progressivamente.
 
@@ -106,3 +107,38 @@ Os resultados apresentados não representam, por si só, validação para uso em
 ---
 
 Human Imagination Studio
+
+
+<!-- LAB09-START -->
+
+## LAB 09 - Face Detection Algorithm Comparison
+
+[![LAB 09](https://img.shields.io/badge/LAB-09-blue)](labs/09-face-detection-comparison)
+![Dlib](https://img.shields.io/badge/Dlib-20.0.1-blue)
+![CNN](https://img.shields.io/badge/Deep%20Learning-CNN%20%2B%20MMOD-red)
+![Benchmark](https://img.shields.io/badge/Benchmark-160%20inferences-success)
+
+Comparative experimental analysis of Haar Cascade, HOG + SVM
+and CNN + MMOD on CPU hardware.
+
+### Research Highlights
+
+| Indicator | Result |
+|---|---:|
+| Algorithms evaluated | 3 |
+| Comparative configurations | 9 |
+| Supporting benchmark iterations | 160 |
+| Haar detections after ROI and CLAHE | 9/9 |
+| HOG mean inference latency | 22.35 ms |
+| CNN full-frame mean inference latency | 3322.58 ms |
+| CNN ROI observed latency reduction | 95.37% |
+| CNN ROI observed speedup | 21.58x |
+| IoU between CNN predictions | 1.0000 |
+
+Results are specific to the tested images, hardware and
+experimental configurations. Detection metrics rely on
+visual inspection.
+
+[Explore LAB 09 - Full Technical Documentation](labs/09-face-detection-comparison/README.md)
+
+<!-- LAB09-END -->

@@ -1,0 +1,9 @@
+name: cv-dlib
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.16
+  - dlib=20.0.1=cpu_py312h8d69d7c_1
+  - opencv=4.13.0
+  - numpy=2.2.6

@@ -1,0 +1,57 @@
+{
+    "imagem": "people3.jpg",
+    "resolucao": [
+        626,
+        294
+    ],
+    "faces_esperadas": 9,
+    "resultados": [
+        {
+            "algoritmo": "HAAR",
+            "parametros": {
+                "scale_factor": 1.05,
+                "min_neighbors": 3,
+                "min_size": [
+                    15,
+                    15
+                ]
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "latencia_ms": 91.41989995259792,
+            "baseline_ms": 33.59,
+            "variacao_pct": 172.16403677462907,
+            "fps_teorico": 10.93853745758319,
+            "evidencia": "02_HAAR_otimizado.png"
+        },
+        {
+            "algoritmo": "HOG",
+            "parametros": {
+                "upsample": 2,
+                "threshold": 0.0
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "latencia_ms": 520.6565000116825,
+            "baseline_ms": 33.35,
+            "variacao_pct": 1461.1889055822562,
+            "fps_teorico": 1.9206520997578287,
+            "evidencia": "02_HOG_otimizado.png"
+        },
+        {
+            "algoritmo": "CNN",
+            "parametros": {
+                "upsample": 2
+            },
+            "deteccoes": 0,
+            "boxes": [],
+            "latencia_ms": 82015.82390000112,
+            "baseline_ms": 5824.08,
+            "variacao_pct": 1308.2193908737709,
+            "fps_teorico": 0.01219276905904479,
+            "evidencia": "02_CNN_otimizado.png"
+        }
+    ],
+    "painel": "02_COMPARATIVO_otimizado.png",
+    "validacao_visual": "PENDENTE"
+}

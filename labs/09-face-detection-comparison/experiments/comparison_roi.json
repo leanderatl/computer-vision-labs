@@ -1,0 +1,104 @@
+{
+    "imagem": "people3.jpg",
+    "faces_esperadas": 9,
+    "roi": [
+        0,
+        65,
+        626,
+        125
+    ],
+    "escala": 4,
+    "interpolacao": "INTER_CUBIC",
+    "resultados": [
+        {
+            "algoritmo": "HAAR",
+            "deteccoes": 9,
+            "boxes": [
+                [
+                    438,
+                    99,
+                    453,
+                    114
+                ],
+                [
+                    556,
+                    103,
+                    570,
+                    117
+                ],
+                [
+                    235,
+                    86,
+                    251,
+                    101
+                ],
+                [
+                    48,
+                    87,
+                    63,
+                    102
+                ],
+                [
+                    504,
+                    88,
+                    519,
+                    103
+                ],
+                [
+                    105,
+                    88,
+                    121,
+                    104
+                ],
+                [
+                    299,
+                    92,
+                    314,
+                    107
+                ],
+                [
+                    365,
+                    97,
+                    380,
+                    112
+                ],
+                [
+                    183,
+                    96,
+                    196,
+                    109
+                ]
+            ],
+            "latencia_ms": 210.8874999685213,
+            "parametros": {
+                "scale_factor": 1.05,
+                "min_neighbors": 3,
+                "min_size": [
+                    24,
+                    24
+                ],
+                "clahe": true
+            }
+        },
+        {
+            "algoritmo": "HOG",
+            "deteccoes": 0,
+            "boxes": [],
+            "latencia_ms": 106.43070004880428,
+            "parametros": {
+                "upsample": 0,
+                "threshold": 0.0
+            }
+        },
+        {
+            "algoritmo": "CNN",
+            "deteccoes": 0,
+            "boxes": [],
+            "latencia_ms": 21641.10599993728,
+            "parametros": {
+                "upsample": 0
+            }
+        }
+    ],
+    "validacao_visual": "PENDENTE"
+}

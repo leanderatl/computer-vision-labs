@@ -1,0 +1,232 @@
+{
+    "laboratorio": "CNN + Dlib MMOD",
+    "modelo": "mmod_human_face_detector.dat",
+    "ambiente": {
+        "processador": "Intel Core i5-4590S",
+        "ram_gb": 15.95,
+        "cuda": false,
+        "dlib": "20.0.1",
+        "opencv": "4.13.0",
+        "numpy": "2.2.6"
+    },
+    "protocolo": {
+        "warmup_por_configuracao": 5,
+        "inferencias_por_configuracao": 30,
+        "total_inferencias": 60
+    },
+    "evidencia": {
+        "arquivo": "05_CNN_benchmark.csv",
+        "sha256": "de0c490607c077a829ba80db7f995497a51ce5c9a48c7699c5c5df7aa76caf96"
+    },
+    "experimentos_historicos": [
+        {
+            "etapa": "03.1",
+            "imagem": "megan.jpg",
+            "modo": "FULL_FRAME",
+            "upsample": 0,
+            "latencia_ms": 6838.43,
+            "deteccoes": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "03.2",
+            "imagem": "megan.jpg",
+            "modo": "FULL_FRAME",
+            "upsample": 1,
+            "latencia_ms": 20610.58,
+            "deteccoes": 1,
+            "score": 0.9512,
+            "box": [
+                225,
+                21,
+                264,
+                61
+            ],
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "status": "DRS"
+        },
+        {
+            "etapa": "03.3",
+            "imagem": "gabriel.png",
+            "modo": "FULL_FRAME",
+            "upsample": 0,
+            "latencia_ms": 4046.75,
+            "deteccoes": 1,
+            "score": 1.0443,
+            "box": [
+                167,
+                37,
+                281,
+                151
+            ],
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "status": "DRS"
+        },
+        {
+            "etapa": "04.1",
+            "imagem": "megan.jpg",
+            "modo": "ROI_140x110",
+            "roi": [
+                160,
+                0,
+                300,
+                110
+            ],
+            "upsample": 1,
+            "latencia_ms": 2006.87,
+            "deteccoes": 1,
+            "score": 0.9506,
+            "box": [
+                225,
+                21,
+                264,
+                61
+            ],
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "status": "DRS"
+        },
+        {
+            "etapa": "04.2",
+            "imagem": "megan.jpg",
+            "modo": "ROI_140x110",
+            "roi": [
+                160,
+                0,
+                300,
+                110
+            ],
+            "upsample": 0,
+            "latencia_ms": 458.36,
+            "deteccoes": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "status": "NDRS"
+        },
+        {
+            "etapa": "04.3",
+            "imagem": "megan.jpg",
+            "modo": "ROI_80x80",
+            "roi": [
+                200,
+                0,
+                280,
+                80
+            ],
+            "upsample": 1,
+            "latencia_ms": 955.09,
+            "deteccoes": 1,
+            "score": 0.943,
+            "box": [
+                225,
+                21,
+                264,
+                61
+            ],
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "iou_entre_deteccoes": 1.0,
+            "status": "DRS"
+        }
+    ],
+    "benchmark": {
+        "FULL_FRAME": {
+            "imagem": "gabriel.png",
+            "resolucao": [
+                400,
+                300
+            ],
+            "upsample": 0,
+            "inferencias": 30,
+            "media_ms": 3322.579257,
+            "mediana_ms": 3318.74895,
+            "desvio_padrao_amostral_ms": 51.908365,
+            "minimo_ms": 3246.2404,
+            "maximo_ms": 3462.4003,
+            "coeficiente_variacao_pct": 1.562291,
+            "p50_ms": 3318.74895,
+            "p90_ms": 3381.27506,
+            "p95_ms": 3409.12668,
+            "p99_ms": 3453.169745,
+            "fps_teorico": 0.300971,
+            "consistencia_pct": 100.0,
+            "assinatura": [
+                [
+                    167,
+                    37,
+                    281,
+                    151,
+                    1.04433
+                ]
+            ],
+            "inferencias_dentro_30fps": 0,
+            "variacao_baseline_pct": -17.895119,
+            "status": "DRS"
+        },
+        "ROI_80x80": {
+            "imagem": "megan.jpg",
+            "resolucao": [
+                80,
+                80
+            ],
+            "upsample": 1,
+            "inferencias": 30,
+            "media_ms": 730.376217,
+            "mediana_ms": 727.55585,
+            "desvio_padrao_amostral_ms": 11.920889,
+            "minimo_ms": 709.4464,
+            "maximo_ms": 761.2552,
+            "coeficiente_variacao_pct": 1.632157,
+            "p50_ms": 727.55585,
+            "p90_ms": 746.93587,
+            "p95_ms": 749.07054,
+            "p99_ms": 758.114819,
+            "fps_teorico": 1.369157,
+            "consistencia_pct": 100.0,
+            "assinatura": [
+                [
+                    225,
+                    21,
+                    264,
+                    61,
+                    0.942992
+                ]
+            ],
+            "inferencias_dentro_30fps": 0,
+            "variacao_baseline_pct": -23.528022,
+            "status": "DRS"
+        }
+    },
+    "otimizacao_roi": {
+        "reducao_latencia_pct": 95.3660207524485,
+        "reducao_pixels_pct": 96.83481701285855,
+        "speedup": 21.579725470898033,
+        "iou_entre_deteccoes": 1.0
+    },
+    "comparacao_hog": {
+        "imagem": "gabriel.png",
+        "hog_media_ms": 22.35,
+        "cnn_media_ms": 3322.579257,
+        "razao_cnn_hog": 148.661264295302
+    },
+    "limitacoes": [
+        "ROI definida manualmente.",
+        "Amostras nao independentes.",
+        "Validacao visual das deteccoes.",
+        "IoU entre predicoes, nao ground truth.",
+        "Benchmarks CNN com imagens diferentes.",
+        "FPS teorico nao representa pipeline completo.",
+        "Historico transcrito dos resultados anteriores."
+    ],
+    "status": "DRS"
+}
