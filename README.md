@@ -9,7 +9,7 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Labs](https://img.shields.io/badge/Labs-09-success)
+![Labs](https://img.shields.io/badge/Labs-10-success)
 ![Status](https://img.shields.io/badge/Status-Experimental-orange)
 
 **Visão Computacional e Processamento de Imagens**
@@ -47,6 +47,7 @@ Documentar a evolução técnica dos algoritmos, desde os fundamentos de process
 | 07 | Contagem de veículos por linha virtual | Experimento validado |
 | 08 | [Haar Cascade - Análise e otimização experimental](labs/08-haar-cascade-optimization/README.md) | Experimento reproduzido |
 | 09 | [Face Detection Comparison](labs/09-face-detection-comparison) | Haar Cascade, HOG, CNN |
+| 10 | [LBPH Face Recognition](labs/10-lbph-face-recognition) | Supervised recognition, deduplication and grid search |
 
 Os códigos-fonte e os registros técnicos serão adicionados progressivamente.
 
@@ -142,3 +143,21 @@ visual inspection.
 [Explore LAB 09 - Full Technical Documentation](labs/09-face-detection-comparison/README.md)
 
 <!-- LAB09-END -->
+
+
+## LAB 10 - LBPH Face Recognition
+
+- 165 original images and 156 unique samples.
+- 15 enrolled identities.
+- 18 hyperparameter configurations.
+- 54 cross-validation training runs.
+- 1,998 validation predictions.
+- Baseline accuracy: 88.89%.
+- Optimized accuracy: 95.56%.
+- Optimized macro F1: 95.43%.
+- Observed error reduction: 60%.
+- CPU-only inference.
+- No biometric models or photographs redistributed.
+
+Experimental results are limited to the evaluated
+closed-set dataset.

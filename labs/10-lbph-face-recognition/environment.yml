@@ -1,0 +1,7 @@
+name: lab10-lbph
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - opencv=4.13.0
+  - numpy=2.2.6

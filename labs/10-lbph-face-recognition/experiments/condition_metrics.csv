@@ -1,0 +1,13 @@
+condition,samples,correct,accuracy
+centerlight.gif,5,2,0.4
+gif,1,1,1.0
+glasses.gif,2,2,1.0
+happy.gif,6,6,1.0
+leftlight.gif,3,3,1.0
+noglasses.gif,5,5,1.0
+normal.gif,2,2,1.0
+rightlight.gif,2,0,0.0
+sad.gif,6,6,1.0
+sleepy.gif,1,1,1.0
+surprised.gif,8,8,1.0
+wink.gif,4,4,1.0

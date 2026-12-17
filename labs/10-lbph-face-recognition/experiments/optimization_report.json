@@ -1,0 +1,42 @@
+{
+    "algorithm": "LBPH",
+    "method": "Stratified 3-fold grid search",
+    "seed": 42,
+    "development_samples": 111,
+    "configurations": 18,
+    "training_runs": 54,
+    "validation_predictions": 1998,
+    "selection_metric": "mean_macro_f1",
+    "baseline_cv": {
+        "config_id": 2,
+        "radius": 1,
+        "neighbors": 8,
+        "grid_x": 8,
+        "grid_y": 8,
+        "dimensions": 16384,
+        "mean_accuracy": 0.7837837837837838,
+        "std_accuracy": 0.08108108108108109,
+        "mean_macro_f1": 0.7633862433862434,
+        "mean_training_ms": 190.09289999182025,
+        "mean_latency_ms": 4.892507214560635,
+        "median_latency_ms": 4.673299961723387
+    },
+    "best_cv": {
+        "config_id": 18,
+        "radius": 3,
+        "neighbors": 10,
+        "grid_x": 12,
+        "grid_y": 12,
+        "dimensions": 147456,
+        "mean_accuracy": 0.8378378378378378,
+        "std_accuracy": 0.08108108108108109,
+        "mean_macro_f1": 0.8267724867724868,
+        "mean_training_ms": 218.7310999725014,
+        "mean_latency_ms": 19.61228918695302,
+        "median_latency_ms": 19.08879994880408
+    },
+    "elapsed_seconds": 27.953515199944377,
+    "test_images_loaded": 0,
+    "test_predictions": 0,
+    "status": "DRS_TECHNICAL"
+}
